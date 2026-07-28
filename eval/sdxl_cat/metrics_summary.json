@@ -1,0 +1,22 @@
+{
+  "model_path": "/home/gdf/prune_sd3/save_model/sdxl_cat/pruned_unet_1.pt",
+  "dataset_path": "/home/gdf/prune_sd3/local_dataset/train/cat_prompts_top5000_dedup_diff.tsv",
+  "fid_ref_path": "/home/gdf/prune_sd3/eval/cat",
+  "num_samples": 5000,
+  "device": "cuda:0",
+  "dtype": "torch.float16",
+  "height": 1024,
+  "width": 1024,
+  "guidance_scale": 7.0,
+  "num_inference_steps": 25,
+  "seed": 24432,
+  "clip_score_mean": 0.844345450592041,
+  "clip_score_count": 5000,
+  "ssim_mean": null,
+  "ssim_count": 0,
+  "imagereward_mean": 0.8344760534389294,
+  "imagereward_count": 5000,
+  "fid": 40.89934475748413,
+  "generation_flops_avg": 260085468036516.0,
+  "generation_flops_num_images": 1
+}

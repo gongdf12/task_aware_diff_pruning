@@ -1,0 +1,6 @@
+这个文件夹存放关于sd3.5medium taskware cat裁剪的评估结果，
+他对应的OBS-oneshot的裁剪结果测评放在/data/gdf/model_image/image/pruned_model_{0,1,2,3}文件夹中，对应
+15%30%45%60%的裁剪
+
+
+对于sdxl taskware cat裁剪结果 放在/data/gdf/model_image/image/pruned_unet_{0,1,2,3} 对应10%-40%
