@@ -1,0 +1,23 @@
+python  /root/autodl-tmp/prune_sd3/RL_obs/lib/diff_pruning_main.py \
+    --model_path /root/autodl-tmp/modelscope_models/sdmedium \
+    --model_family sd3 \
+    --prune_method diff-pruning \
+    --seed 24432 \
+    --sparsity_ratio 0.2 \
+    --sparsity_type structured \
+    --diff_pruning_thr 0.05 \
+    --diff_pruning_max_steps 1000 \
+    --timestep_weight_strategy uniform \
+    --timestep_min_weight 0.8 \
+    --timestep_max_weight 1.2 \
+    --dataset gcc3m \
+    --num_samples 50 \
+    --num_inference_steps 25 \
+    --batch_size 4 \
+    --height 1024 \
+    --width 1024 \
+    --guidance_scale 7.0 \
+    --num_pruned_groups 4 \
+    --demo_evaluate \
+    --demo_dir Diff_Pruning_SD3_test.png \
+    --save_model /root/autodl-tmp/prune_sd3/save_model/diff_sd3medium
