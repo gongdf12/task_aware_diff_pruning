@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# 日志与临时文件
+*.log
+nohup.out
+*.tmp
+*.bak
+*.swp
+
+# 模型权重 / 大文件（如需上传请改用 git lfs track）
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+*.onnx
+
+# 结果目录（按需保留，例如只提交 json/csv 指标时可注释掉）
+# outputs/
+# results/
+# samples/
